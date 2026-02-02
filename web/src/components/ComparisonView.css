@@ -1,0 +1,133 @@
+.comparison-view {
+  height: 100%;
+  overflow-y: auto;
+  max-height: calc(100vh - 200px);
+}
+
+.comparison-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.summary-card {
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+}
+
+.summary-card h3 {
+  margin-bottom: 1rem;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.metric {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.metric-label {
+  color: #666;
+}
+
+.metric-value {
+  font-weight: 600;
+  color: #667eea;
+}
+
+.comparison-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.section {
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.section h3 {
+  margin-bottom: 0.75rem;
+  color: #333;
+  font-size: 1rem;
+}
+
+.findings-list {
+  list-style: none;
+  padding: 0;
+}
+
+.finding {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: white;
+  border-radius: 6px;
+  border-left: 3px solid #667eea;
+  position: relative;
+}
+
+.finding.severity-critical {
+  border-left-color: #dc3545;
+}
+
+.finding.severity-high {
+  border-left-color: #fd7e14;
+}
+
+.finding.severity-medium {
+  border-left-color: #ffc107;
+}
+
+.severity-badge,
+.confidence-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  margin-left: 0.5rem;
+  font-size: 0.75rem;
+  border-radius: 4px;
+  background: #e0e0e0;
+  color: #333;
+}
+
+.severity-badge {
+  float: right;
+}
+
+.confidence-badge {
+  float: right;
+  background: #667eea;
+  color: white;
+}
+
+.impact {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #e0e0e0;
+  color: #666;
+  font-style: italic;
+}
+
+.no-findings {
+  color: #999;
+  font-style: italic;
+  text-align: center;
+  padding: 1rem;
+}
+
+.llm-explanation {
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.llm-explanation p {
+  margin-bottom: 0.5rem;
+}

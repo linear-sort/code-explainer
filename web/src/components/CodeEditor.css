@@ -1,0 +1,29 @@
+.code-editor {
+  margin-bottom: 1rem;
+}
+
+.code-editor-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.code-textarea {
+  width: 100%;
+  min-height: 400px;
+  padding: 1rem;
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  resize: vertical;
+  background: #f8f8f8;
+}
+
+.code-textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  background: white;
+}
